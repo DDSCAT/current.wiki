@@ -1,1 +1,1 @@
-Welcome to the current wiki!
+Welcome to DDSCAT documentation
