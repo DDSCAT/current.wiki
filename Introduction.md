@@ -24,7 +24,7 @@ DDSCAT 7.3 differs from DDSCAT 7.2 by offering these options:
 
 * DDSCAT 7.3 is gratis, subject to the GNU General Public License. You may copy, distribute, and/or modify the software identified as under this agreement. If you distribute copies of this software, you must give the recipients all the rights that you have.
 
-**DDSCAT references**
+** DDSCAT references **
 
 If you use DDSCAT, we request that you reference some of the papers on which DDSCAT is based
 
@@ -33,7 +33,7 @@ Draine, B.T., & Flatau, P.J., "Discrete-dipole approximation for periodic target
 P. J. Flatau and B. T. Draine, "Fast near field calculations in the discrete dipole approximation for regular rectilinear grids," Opt. Express 20, 1247-1252 (2012) (if you use this option of the code)
 P. J. Flatau and B. T. Draine, "Light scattering by hexagonal columns in the discrete dipole approximation," Opt. Express 22, 21834-21846 (2014).
 
-#DDSCAT user guide
+# DDSCAT user guide
 
 An extensive UserGuide is available: "UserGuide for the Discrete Dipole Approximation Code DDSCAT 7.3"
 See book version of DDSCAT User Guide 7.3**
